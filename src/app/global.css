@@ -1,0 +1,105 @@
+.body {
+  background-color: #1a192e;
+  width: 100%;
+  height: 100%;
+}
+
+.bodyContainer {
+  margin-left: 20%;
+  margin-right: 20%;
+  width: 60%;
+  height: 100%;
+  background-color: #2a2a53;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3); /* X-offset Y-offset blur color */
+}
+
+.container {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  /* width: 50%; */
+  height: auto;
+}
+.inputboxcontainer {
+  margin-top: 20px;
+  width: 80%;
+  /* display: flex;
+    flex-direction: row;
+    align-items: center; */
+}
+.inputBox {
+  background-color: #2a2a53; /* Input background color */
+
+  width: 80%;
+  height: 40px;
+  border-width: 1px solid black;
+  border-radius: 20px;
+  color: white;
+  outline: none;
+  background-color: #4d4d76;
+  border: none; /* removes default black border */
+}
+.inputBox::placeholder {
+  color: white; /* Changes placeholder color */
+  opacity: 1; /* Ensures it's not faded */
+  margin-left: 10px;
+}
+.inputBox:focus {
+  border-color: #4cafef; /* border color when focused */
+}
+
+.btn {
+  margin-left: 10px;
+  height: 40px;
+  padding: 0 16px; /* space left and right */
+  border-radius: 14px;
+  background-color: #009dff; /* added # */
+  color: white;
+  border: none; /* removes default black border */
+
+  font-weight: bold; /* optional */
+  cursor: pointer;
+}
+
+.listBox {
+  background-color: #2a2a53; /* Input background color */
+
+  width: 80%;
+  height: 60px;
+  border-width: 1px solid black;
+  border-radius: 15px;
+  color: white;
+  outline: none;
+  background-color: #4d4d76;
+  border: none; /* removes default black border */
+}
+.listContainer{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding-right: 15px;
+    padding-left: 15px;
+
+}
+.checkBoxcontainer{
+    display: flex;
+    flex-direction: row;
+    
+}
+
+.title{
+    margin-left: 20px;
+}
+.btn.edit {
+  background-color: orange;
+  margin-top: 10px;
+}
+.btn.delete {
+  background-color: red;
+    margin-left: 20px;
+      margin-top: 10px;
+
+
+}
